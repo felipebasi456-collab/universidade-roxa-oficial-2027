@@ -1,0 +1,16 @@
+UNIVERSIDADE ROXA - PRIMEIRA INTEGRACAO SUPABASE
+
+Esta versão conecta o login ao Supabase Auth, carrega o perfil em public.profiles, respeita role/active, atualiza o nome do perfil no banco e lê/atualiza o status dos colaboradores em public.collaborators.
+
+Configuração pública incluída no index.html:
+Project URL: https://iwpymjvrepzbwxxiiqji.supabase.co
+Publishable key: sb_publishable_... (chave pública, não é service_role)
+
+IMPORTANTE:
+- Nunca coloque a service_role key no navegador.
+- A criação de contas de colaboradores ainda precisa de uma Edge Function/servidor seguro, pois o Supabase Admin API não pode ser chamado do frontend. O formulário avisa que essa etapa está pendente e não salva dados localmente.
+- As avaliações e progresso ainda permanecem no armazenamento local nesta primeira etapa. A próxima fase é criar tabelas/RLS para progresso, tentativas e resultados e sincronizar esses dados.
+- A política atual de profiles permite UPDATE apenas para admin/manager. Para permitir que colaboradores editem o próprio nome, será necessário ajustar a política com segurança.
+
+PUBLICAÇÃO:
+Substitua os arquivos do site pelo conteúdo desta pasta no repositório GitHub conectado à Vercel e aguarde o novo deploy.
